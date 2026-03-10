@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Rosé Itália</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="menu-icon" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <h1 class="titulo">
+            Conheça a casa
+        </h1>
+
+        <div class="logo">
+            <img class="logo" src="img/logo1.png" alt="La Rosé Itália" width="50px" height="150px">
+        </div>
+        </header>
+
+    <nav id="menu" class="menu">
+    <ul>
+        <li><a href="index.html">Conheça a casa</a></li>
+        <li><a href="prato.html">Opções de pratos</a></li>
+        <li><a href="vinho.html">Opções de vinhos</a></li>
+    </ul>
+    </nav>
+
+
+    <section class="container">
+    <div class="card-imagem">
+        <div class="tag">
+            La’Rosé Itália
+        </div>
+        <img src="img/casa.jpg" alt="Interior do restaurante">
+    </div>
+
+
+    <div class="card-texto">
+        <h2>La’Rosé Itália</h2>
+
+        <p>
+        Restaurante sofisticado especializado em massas italianas artesanais frescas e vinhos finos selecionados.
+        </p>
+
+        <p>
+        Destaque: imponente adega central de vidro e madeira no meio do salão, exibindo dezenas de excelentes garrafas.
+        </p>
+
+        <p>
+        Ambiente elegante com tons rosé, iluminação aconchegante e mesas refinadas – perfeito para um encontro romântico a dois ou uma noite descontraída com amigos.
+        </p>
+
+        <p>
+        Uma experiência completa de sabor, vinho e charme italiano.
+        </p>
+    </div>
+    </section>
+
+
+    <footer class="rodape">
+
+        <span>fale conosco: +55 11 96260-6110</span>
+
+        <span>siga-nos: @la_roseitaila</span>
+
+    </footer>
+
+
+    <script>
+        function toggleMenu(){
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("abrir");
+        }
+    </script>
+
+</body>
+</html>

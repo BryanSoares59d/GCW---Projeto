@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratos da Casa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topo">
+
+<div class="menu-icon" onclick="toggleMenu()">
+☰
+</div>
+
+<h1 class="titulo">
+Pratos da casa
+</h1>
+
+<div class="logo">
+<img class="logo" src="img/logo1.png" alt="La Rosé Itália" width="50" height="150">
+</div>
+
+</header>
+
+<nav id="menu" class="menu">
+
+    <ul>
+    
+    <li><a href="index.html">Conheça a casa</a></li>
+    
+    <li><a href="prato.html">Opções de pratos</a></li>
+    
+    <li><a href="vinho.html">Opções de vinhos</a></li>
+    
+    </ul>
+    
+    </nav>
+
+
+<section class="pratos">
+
+<h2 class="nome-prato">
+Spaghetti all'Assassina
+</h2>
+
+
+<div class="prato-centro">
+
+<img src="img/prato.jpg" class="imagem-prato">
+
+
+</div>
+
+
+<div class="descricao-prato">
+
+<p>
+Um prato de Bari (Puglia) que virou sensação moderna: spaghetti
+levemente dourado diretamente no molho de tomate picante,
+queimado levemente no fundo da panela para criar crocância
+caramelizada e sabor defumado intenso.
+</p>
+
+<p>
+É ousado, "assassino" de tão picante e crocante — totalmente
+diferente do macarrão comum.
+</p>
+
+</div>
+
+</section>
+
+
+<footer class="rodape">
+
+<span>fale conosco: +55 11 96260-6110</span>
+
+<span>siga-nos: @la_roseitaila</span>
+
+</footer>
+
+
+<script>
+
+function toggleMenu(){
+
+const menu = document.getElementById("menu");
+
+menu.classList.toggle("abrir");
+
+}
+
+</script>
+
+</body>
+</html>

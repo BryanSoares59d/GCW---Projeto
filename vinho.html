@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinhos da Casa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="menu-icon" onclick="toggleMenu()">
+         ☰
+    </div>
+
+    <h1 class="titulo">
+        Vinhos da casa
+    </h1>
+
+    <div class="logo">
+        <img class="logo" src="img/logo1.png" alt="La Rosé Itália" width="50" height="150">
+    </div>
+
+    </header>
+        <nav id="menu" class="menu">
+        <ul>   
+        <li><a href="index.html">Conheça a casa</a></li>   
+        <li><a href="prato.html">Opções de pratos</a></li>   
+        <li><a href="vinho.html">Opções de vinhos</a></li>
+        </ul>  
+    </nav>
+
+    <section class="vinhos">
+        <div class="vinho-container">
+        <div class="vinho-imagem">
+        <img src="img/vinho.jpg" alt="Vinho Gavi di Gavi">
+    </div>
+
+    <div class="vinho-texto">
+
+    <h2>
+        Branco seco: Gavi di Gavi DOCG
+    </h2>
+
+    <p>
+        Um branco elegante e mineral do Piemonte, feito com uva Cortese.
+        Fresco, com notas cítricas, florais e toque de amêndoa.
+    </p>
+
+    <p>
+        Harmoniza com massas leves, frutos do mar, pesto ou Ravioli
+        Doppi vegetariano. Perfeito para entrada ou pratos mais delicados.
+    </p>
+
+    </div>
+        <button class="seta">➜</button>
+    </div>
+    </section>
+
+
+    <footer class="rodape">
+        <span>fale conosco: +55 11 96260-6110</span>
+        <span>siga-nos: @la_roseitaila</span>
+    </footer>
+
+
+    <script>
+        function toggleMenu(){
+        let menu = document.getElementById("menu");
+        menu.classList.toggle("ativo");
+        }
+    </script>
+
+</body>
+</html>
